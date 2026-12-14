@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>НУ ОК ЮБКА — концепция сайта ателье</title>
+<meta name="description" content="Предпросмотр сайта «НУ ОК ЮБКА». Четыре модели, четыре настроения. Итальянские ткани и пошив по индивидуальным меркам.">
+<meta property="og:title" content="НУ ОК ЮБКА — концепция сайта ателье">
+<meta property="og:description" content="Четыре модели, четыре настроения. Посмотрите коллекцию и выберите образ.">
+<meta property="og:image" content="https://rufus1990000.github.io/nu-ok-yubka/assets/evening.jpg">
+<meta name="theme-color" content="#f8f5ef">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/Cormorantn500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Cormoranti500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body id="top">
+<svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><symbol id="heart" viewBox="0 0 24 24"><path d="M12 21S2 14.6 2 8.2C2 2 9 1.1 12 6c3-4.9 10-4 10 2.2C22 14.6 12 21 12 21Z" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round"/></symbol></svg>
+<a href="#collection" class="skip">Перейти к коллекции</a>
+<header><button class="burger" aria-label="Меню" data-menu><i></i><i></i></button>
+<nav aria-label="Главное меню"><a href="#collection">Коллекция</a><a href="#brand">О бренде</a><a href="#sewing">Пошив</a></nav>
+<a class="logo" href="#top"><img src="assets/logo-dark.svg" alt="НУ ОК ЮБКА"></a>
+<div class="actions"><button class="favs" aria-label="Избранное" data-favs><svg class="heart"><use href="#heart"/></svg><span hidden>0</span></button><button class="under" data-order="">Обсудить пошив</button></div>
+</header>
+<main>
+<section class="hero" aria-labelledby="headline">
+<div class="picture"><div class="camera"><div class="coverLayer"><img src="assets/evening.jpg" fetchpriority="high" alt="Вечерний образ с юбкой «Изобилие» в ресторане"><video id="evening" data-file="assets/izobilie.mp4" data-mobile="assets/izobilie-mobile.mp4" loop muted playsinline preload="none" disablepictureinpicture disableremoteplayback aria-hidden="true" tabindex="-1"></video></div></div><div class="halo" aria-hidden="true"></div></div>
+<div class="intro"><div class="label"><span></span>Индивидуальный пошив</div>
+<h1 id="headline"><span class="cut"><span>Юбка как</span></span> <span class="cut"><em>состояние</em></span><svg class="flourish" viewBox="0 0 510 38" fill="none" aria-hidden="true"><path pathLength="1" d="M5 31 C138 9 448 0 496 9 Q512 13 421 22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></h1>
+<p>Четыре модели из итальянских тканей. <br>Каждую шьём по вашим меркам.</p>
+<div class="choice"><a class="btn light" href="#collection">Выбрать юбку</a><button type="button" class="watch" data-film aria-haspopup="dialog"><svg viewBox="0 0 48 48" width="48" height="48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="22.5" stroke="currentColor" opacity=".48"/><circle class="orbit" cx="24" cy="24" r="22.5" pathLength="1" stroke="currentColor" transform="rotate(-90 24 24)"/><path d="M20 17L31 24L20 31Z" fill="currentColor"/></svg><span>Смотреть образы<small>00:24</small></span></button></div></div>
+<button type="button" class="coverControl" aria-label="Воспроизвести видео на обложке" aria-controls="evening" hidden>
+<svg viewBox="0 0 46 46" fill="none" aria-hidden="true">
+<circle cx="23" cy="23" r="21.4" stroke="currentColor" opacity=".42"/>
+<circle class="coverMeter" cx="23" cy="23" r="21.4" pathLength="1" stroke="currentColor" stroke-width="1.5" transform="rotate(-90 23 23)"/>
+<path class="pauseCover" d="M20 17v12M26 17v12" stroke="currentColor" stroke-width="1.95" stroke-linecap="round"/>
+<path class="playCover" d="M19.5 16.8 30 23l-10.5 6.2Z" fill="currentColor"/>
+</svg>
+</button>
+<a class="credit" href="#abundance"><span>«Изобилие»</span><small>18 000 ₽</small></a>
+</section>
+<section class="collection section" id="collection">
+<div class="split">
+<div><p class="label"><span></span>Коллекция</p><h2>Четыре <em>настроения</em></h2></div>
+<div class="view" aria-label="Вид коллекции" role="group"><button aria-pressed="true" data-view="outfit">Образы</button><button aria-pressed="false" data-view="detail">Только юбки</button></div>
+</div>
+<div class="grid" id="cards"></div>
+<noscript>В коллекции «Вдохновение», «Изобилие», «Круиз» и «Элегантность». Любая модель стоит 18 000 ₽. Для просмотра фотографий включите JavaScript.</noscript>
+</section>
+<section class="story" id="brand"><div class="portrait"><img loading="lazy" src="assets/founders.jpg" alt="Наталья Удовиченко и Оксана Кнап, основательницы НУ ОК ЮБКА"></div>
+<div class="storyText"><div class="label"><span></span>О бренде</div>
+<h2>Дизайнер<br><em>и стилист</em></h2>
+<p>Мы — Наталья Удовиченко и Оксана Кнап. Вместе придумали «НУ ОК ЮБКА». В названии спрятаны наши инициалы.</p>
+<p>Наталья продумывает крой и то, как рисунок ложится на ткань. Оксана подбирает сочетания, чтобы вы могли надеть юбку с любимым жакетом, шёлковой рубашкой или тем самым свитером.</p>
+<button class="under" data-order="">Помогите выбрать модель</button></div></section>
+<section id="sewing" class="section process">
+<div class="label"><span></span>Индивидуальный пошив</div>
+<h2>По <em>вашим</em> меркам</h2>
+<div class="atelierArt" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" fill="none" stroke="#471c28" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+  <g data-step="silhouette">
+    <path stroke="#ab634f" stroke-width="1.15" d="M1 92C48 92 64 68 90 68C116 68 89 92 85 77C81 62 126 27 157 19"/>
+    <path d="M157 19Q180 24 203 19L204 28Q211 49 222 69Q233 91 249 112C240 111 235 123 225 121C216 119 212 129 202 127C191 124 185 134 174 129C166 125 156 131 148 125C140 119 132 124 125 117Q119 113 111 113C130 89 148 51 156 28Z"/>
+    <path d="M156 28Q180 33 204 28"/>
+    <path stroke-width="1" d="M162 33Q153 76 129 113M170 32C168 64 160 102 149 124Q156 115 159 99M180 33Q176 93 175 117M189 33C188 54 192 93 202 127Q202 119 201 107M197 32Q205 75 225 120M214 78Q220 96 233 111"/>
+    <path stroke="#ab634f" stroke-width="1.15" d="M203 19C262 10 293 101 392 101C441 101 476 75 503 75C534 75 522 101 503 97C477 91 505 57 574 58"/>
+  </g>
+  <g data-step="measure">
+    <path d="M563 16C568 29 576 43 574 58M574 73C568 95 556 110 556 132M635 16C627 37 624 45 625 54M630 75C635 88 642 103 643 121"/>
+    <path stroke-width="1" d="M568 99Q576 83 592 82M603 81Q614 81 622 85M598 44Q600 47 601 43M579 28L583 39M616 35L621 24"/>
+    <path d="M574 58C588 60 615 58 625 54Q633 57 632 66C614 72 589 76 574 73Q567 68 574 58Z"/>
+    <path stroke-width="1" d="M579 59L579 66M584 60V63M589 60V64M594 60V63M599 59L600 66M604 59L605 62M609 58L610 62M614 57L615 60M619 56L621 63M624 55L625 58"/>
+    <path d="M625 54C635 47 647 52 644 65C640 84 636 102 651 124L638 131C619 104 628 85 632 66M630 58Q637 55 637 61"/>
+    <path stroke-width="1" d="M631 72L637 73M630 78L633 79M628 84L632 85M627 90H630M627 96L634 95M628 102L631 101M629 108L633 107M631 114L634 113M634 120L640 117M637 125L640 123"/>
+    <path stroke="#ab634f" stroke-width="1.15" d="M644 65C670 33 728 24 765 51C792 71 786 85 774 84C758 83 761 61 781 61C832 61 837 109 934 94C980 87 1012 22 1055 35"/>
+  </g>
+  <g data-step="stitch">
+    <path d="M973 119C993 96 1043 44 1059 27C1069 16 1075 21 1065 33C1045 54 997 99 973 119Z"/>
+    <path stroke-width="1.1" d="M1053 39C1055 35 1063 26 1065 26C1066 29 1058 37 1053 39Z"/>
+    <path stroke="#ab634f" stroke-width="1.15" d="M1055 35C1015 83 1037 124 1071 111C1103 99 1106 57 1086 63C1062 70 1099 106 1141 105C1167 104 1182 95 1199 91"/>
+    <path stroke-width="1.05" d="M951 120Q986 132 1025 122M987 126Q1005 128 1035 116"/>
+    <path stroke="#ab634f" stroke-width="1.05" d="M951 114L956 116M963 118L968 119M978 121L983 121.5M990 122L995 122M1002 121L1007 120.5M1014 119L1019 117.5M1026 115L1031 113"/>
+  </g>
+</svg></div>
+<div class="steps">
+<div><h3>Выбираем модель</h3><p>Расскажите, куда хотите надеть юбку. Обсудим ткань и длину с учётом вашей любимой обуви.</p></div>
+<div><h3>Уточняем посадку</h3><p>Подскажем, как снять мерки. До пошива согласуем длину, положение пояса и срок готовности.</p></div>
+<div><h3>Шьём и отправляем</h3><p>Пошив занимает от трёх дней. Срок и стоимость доставки рассчитаем отдельно для вашего города.</p></div>
+</div>
+<button class="btn" data-order="">Обсудить пошив</button>
+</section>
+<section class="editorial">
+<div><img loading="lazy" src="assets/cruise-print.jpg" alt="Деталь авторского принта с парусником на юбке «Круиз»"></div>
+<div class="scene"><p class="label"><span></span>Совет стилиста</p><h2 id="scene-title">Круиз</h2><p id="scene-copy"></p><a id="scene-link" class="under" href="#cruise">Посмотреть юбку</a>
+<div id="selectors" aria-label="Выбрать совет" role="group"></div></div>
+</section>
+<section class="questions section" id="questions">
+<h2>О <em>заказе</em></h2><div>
+<details open><summary>Сколько стоит юбка?</summary><p>Каждая из четырёх моделей стоит 18 000 ₽. Перед заказом уточним наличие выбранной ткани, условия оплаты и стоимость доставки.</p></details>
+<details><summary>Как выбрать длину?</summary><p>Возьмите юбку, которую любите носить. Измерьте её от верхнего края пояса до подола. Это ориентир для разговора о длине. Точные мерки согласуем вместе.</p></details>
+<details><summary>Можно ли заказать из другого города?</summary><p>Да, доставляем по России. Укажите город и, если юбка нужна к событию, его дату. Сначала проверим срок пошива и время в пути.</p></details>
+<details><summary>Какие ткани используются?</summary><p>Мы работаем с итальянскими тканями. У «Вдохновения» основа из тонкой шерсти, у «Изобилия» вышитая сетка поверх плотной основы. У «Круиза» авторский принт. Для «Элегантности» выбираем шерсть или шёлк. Состав конкретного отреза уточним перед заказом.</p></details>
+<details><summary>Как согласовать примерку и корректировки?</summary><p>Скажите, в каком городе вы живёте и что особенно важно для посадки. До оформления обсудим доступный способ примерки, условия корректировок и возврата.</p></details>
+</div></section>
+</main>
+<footer id="contacts"><div class="split"><div><p class="label"><span></span>Наталья и Оксана</p><h2>Что наденем <em>завтра?</em></h2></div><button class="btn light" data-order="">Связаться с нами</button></div>
+<div class="footNav"><a href="#top"><img class="footerLogo" src="assets/logo-light.svg" alt="НУ ОК ЮБКА"></a><a href="#collection">Коллекция</a><a href="#sewing">Пошив</a><a href="#questions">Доставка и оплата</a><span class="phone">+7 903 002-75-05</span></div>
+</footer>
+<dialog id="panel" aria-labelledby="panelTitle"><button class="close" aria-label="Закрыть" data-close></button><div id="body"></div></dialog>
+<dialog id="film" aria-label="Четыре настроения" aria-modal="true">
+  <div class="scenes"></div>
+  <div class="filmTop"><img src="assets/logo-light.svg" alt="НУ ОК ЮБКА"><button class="filmClose" type="button" aria-label="Закрыть показ" autofocus></button></div>
+  <div class="filmControls">
+    <div class="reelRail" role="group" aria-label="Модели в показе"></div>
+    <div class="controlsRow">
+      <button class="playback" aria-label="Пауза" type="button"></button><span class="time" aria-hidden="true">00:00 / 00:24</span>
+      <button class="prev" aria-label="Предыдущий образ" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 4L7 12L15 20"/></svg></button>
+      <button class="next" aria-label="Следующий образ" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 4L17 12L9 20"/></svg></button>
+    </div>
+  </div>
+</dialog>
+<div id="status" role="status" aria-live="polite"></div>
+</body></html>
